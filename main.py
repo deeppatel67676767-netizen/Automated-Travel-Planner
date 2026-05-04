@@ -1,7 +1,7 @@
 # ============================================================
-#   AI-BASED TRAVEL PLANNER  —  Goal-Based Agent (No if/else)
+#   AUTOMATED TRAVEL PLANNER  —  Goal-Based Agent
 #   Techniques: BFS Route Search, Greedy Scheduling,
-#               Heuristic-Based Search (Best-First / A*-style),
+#               Heuristic-Based Search,
 #               Goal Scoring, Dispatch Maps
 #
 #   Budget Rule: Transport <= 70% of total budget
